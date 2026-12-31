@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "TempWage",
+    "slug": "tempwage",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Images/tempwage-icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tempwage.app"
+    },
+    "android": {
+      "package": "com.tempwage.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/Images/tempwage-icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/Images/tempwage-icon.png"
+    },
+    "plugins": [
+      [
+       
+  
+
+  "expo-splash-screen",
+  {
+    "image": "./assets/Images/tempwage-splash-logo-safe.png",
+    "imageWidth": 320,
+    "resizeMode": "contain",
+    "backgroundColor": "#FFFFFF"
+  }
+
+
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1d6a8756-0a9b-46b1-9859-25fd30b96ad2"
+      }
+    }
+  }
+}
